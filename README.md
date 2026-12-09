@@ -104,10 +104,8 @@
 ## 📊 Estadísticas de GitHub
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Vale77Bon&show_icons=true&theme=tokyonight&hide_border=true&locale=es" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vale77Bon&layout=compact&theme=tokyonight&hide_border=true&locale=es" />
+  <img src="https://streak-stats.demolab.com/?user=Vale77Bon&theme=tokyonight&hide_border=true&locale=es" alt="Estadísticas de racha en GitHub" />
 </div>
-
 ---
 
 ## 📫 Contacto
@@ -117,3 +115,4 @@ Abierto a oportunidades de **residencia profesional, prácticas o desarrollador 
 - 🌐 **Portafolio:** [valentin-hernandez-molina27.netlify.app](https://valentin-hernandez-molina27.netlify.app)
 - 💼 **LinkedIn:** [linkedin.com/in/hernandez-molina-valentin-943bb0343](https://www.linkedin.com/in/hernandez-molina-valentin-943bb0343)
 - 📧 **Correo:** [valentinhm071@gmail.com](mailto:valentinhm071@gmail.com)
+
